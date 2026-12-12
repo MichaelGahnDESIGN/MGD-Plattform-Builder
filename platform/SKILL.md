@@ -163,6 +163,25 @@ Prefer, when installed:
 - /thread for handoff
 - /projectclean after completion
 
+## ECC Core and skill updates
+
+Use [ECC Core](https://github.com/affaan-m/ECC) as a focused companion for planning, tests,
+systematic debugging, security review and evidence before completion. Load only relevant
+components. Foundation governance, project rules and current vendor documentation take precedence.
+During an authorized setup, configure missing ECC Core through the official installer for the actual
+agent and scope. Inspect existing plugin/manual installations first; do not stack both installation
+methods. Do not silently enable new hooks, MCP connections, paid services or plugin trust.
+
+For authorized updates, route global and explicitly selected project skill directories through
+`/skill-update` from MGD Todo. Inspect origin, commit, full content, local modifications, scope and
+pins; use each plugin's actual manager for ECC and other native plugins. Compare duplicates by
+source and real path, not name alone. Keep the companion registry, tested floors, project locks and
+`--pinned` installations intact. This is separate from application/plugin updates and never edits
+the generated platform's production system.
+See [shared updater and ECC instructions](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
+and [companion ownership](../WIKI/07-AGENTS/COMPANIONS.md). Verify the installed target version;
+running sessions may retain old instructions until a documented reload or new session.
+
 ## Public safety
 
 Never place secrets, personal data, private server information or production dumps in this repository or generated public documentation.

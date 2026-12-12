@@ -74,7 +74,7 @@ Mehr: [Begleiter: Living Documentation, Graphify und Todo](https://github.com/Mi
 
 ## Optionale Design- und Engineering-Skills
 
-Beim ersten Setup des Plattform-Builder-Skills werden zusätzlich [Hallmark](https://github.com/nutlope/hallmark), [ECC Core](https://github.com/affaan-m/ECC) und [Superpowers](https://github.com/obra/superpowers) aus ihren offiziellen Quellen eingerichtet. Der lokale Skill-Update-Ablauf gleicht sie ebenfalls ab. Hallmark ist nur für neue, ausdrücklich beauftragte Oberflächen gedacht; es verändert weder bestehende Themes noch Markenrichtlinien automatisch. ECC- und Superpowers-Plugin-Vertrauen bleibt eine bewusste Entscheidung des Agenten.
+Bei einer beauftragten Einrichtung werden [Hallmark](https://github.com/nutlope/hallmark), [ECC Core](https://github.com/affaan-m/ECC) und [Superpowers](https://github.com/obra/superpowers) nach tatsächlichem Agenten, Scope und vorhandenem Installationsmanager eingerichtet. Hallmark ist nur für neue, ausdrücklich beauftragte Oberflächen gedacht; bestehende Themes und Markenrichtlinien bleiben maßgeblich. ECC und Superpowers ergänzen den Entwicklungsablauf. Updates verwenden denselben Manager und erhalten Nutzeranpassungen und Projekt-Pins. Die notwendigen Vertrauensentscheidungen bleiben beim jeweiligen Agenten.
 
 ---
 
@@ -910,6 +910,14 @@ Sicherheitslücken bitte **nicht mit Exploitdetails als öffentliches Issue** me
 Siehe [SECURITY.md](SECURITY.md).
 
 ---
+
+## 🔄 Skills und ECC aktuell halten
+
+`/skill-update` aus [MGD Todo](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) prüft globale Skill-Ordner und ausdrücklich ausgewählte Projekte. Er erkennt identische oder abweichende Kopien und schützt lokale Anpassungen sowie festgelegte Projektversionen. Unveränderte registrierte Kopien lassen sich mit Sicherung aktualisieren. Git-Checkouts und native Plugins wie ECC bleiben bei ihrem eigenen Updateverfahren.
+
+ECC Core ergänzt Planung, Tests, Fehlersuche und Security-Review. Vor Einrichtung und Updates Agent, Scope und vorhandenen Manager prüfen; keine native Plugin-Installation mit einer vollständigen manuellen Kopie überlagern. Laufende Sitzungen können alte Anweisungen behalten. Ein normaler Webchat ohne lokalen Zugriff kann Deinen Rechner nicht durchsuchen.
+
+[Anleitung, Konfiguration, Dublettenprüfung und ECC-Updates](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
 
 <!-- MGD-USAGE-SUPPORT:START -->
 > [!CAUTION]

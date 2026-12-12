@@ -142,3 +142,20 @@ agent that was told to run `companions status` first. Therefore:
 - The install cannot verify that agents follow the work cycle; the rules live in `AGENTS.md` and
   `CLAUDE.md`, and `release-check` only proves the artifacts exist.
 - The project-local virtual environment uses `Scripts\\` on Windows; that path is implemented but not tested on Windows.
+
+## Skill updates and optional ECC Core
+
+The companion installer keeps existing installations. For an explicit update request, use
+[/skill-update from MGD Todo](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
+to inventory global and selected project copies, inspect full contents, provenance, scope and pins.
+Its copy updater protects existing installer metadata such as `INSTALLATION.json`; a builder-managed
+installation must retain its installer and version record. Do not remove a pinned installation merely
+to obtain a newer copy. Preserve the registry's tested tag/commit pairs and project locks.
+
+ECC Core is an engineering companion for planning, tests, debugging and security review. It does not
+replace the three mandatory companions or add an application dependency. During authorized setup,
+inspect the actual agent, scope and installation method before configuring it. Use official
+[affaan-m/ECC](https://github.com/affaan-m/ECC) instructions and the installed plugin/adapter manager.
+Do not stack a full manual ECC installation on top of a native plugin. Do not enable new hooks, MCP
+connections, paid services or trust as a side effect of a skill update. Verify the resulting version;
+a running agent session may retain older instructions.

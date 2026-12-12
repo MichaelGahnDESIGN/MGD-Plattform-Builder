@@ -6,6 +6,10 @@ The format follows the spirit of Keep a Changelog and semantic versioning.
 
 ## [Unreleased]
 
+- ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
+- Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.
+
+
 ## [0.14.0] - 2026-10-29
 
 - Neues kostenloses Starter-Modul `backup` (`templates/php-mysql-starter/modules/backup/`): verschlüsselte Datenbank- und Dateisicherung nach Zeitplan oder auf Knopfdruck, Public-Key-Verfahren und Paketformat MGDB1 (libsodium `secretstream` + `crypto_box_seal`, Ed25519-signiertes Manifest), PDO-Dump ohne `mysqldump`, Cron-getriebene Läufe mit Zeitbudget, Aufbewahrung nach Anzahl und Höchstalter, Speicherplatzprüfung, Parallelschutz.
