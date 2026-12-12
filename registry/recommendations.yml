@@ -46,6 +46,16 @@ recommendations:
     reason: "Wenn ein Benachrichtigungsbereich gebaut wird; trennt öffentliche und persönliche Inhalte und achtet auf Datensparsamkeit."
     when:
       keywords: ["notification", "benachrichtigung", "glocke", "posteingang", "inbox", "meldungen"]
+  - id: "mgd-datenschutz"
+    name: "MGD Datenschutz-Center und Rechtsseiten"
+    kind: "skill"
+    url: "https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/blob/main/platform/skills/datenschutz/SKILL.md"
+    license: "MIT"
+    summary: "Datenschutzbereich für Admins und Nutzer, durchsuchbare Rechte und Rechtsseiten-Entwürfe, nur was das Projekt braucht."
+    reason: "Wenn Konten, Zahlungen oder Nutzerinhalte vorkommen oder Rechtsseiten (Impressum, Datenschutz, AGB, Widerruf) fehlen; prüft zuerst den Bestand und erfindet keine Angaben."
+    when:
+      features: ["accounts", "billing", "store"]
+      keywords: ["datenschutz", "dsgvo", "gdpr", "privacy", "impressum", "rechtsseiten", "widerruf", "agb", "cookie", "kündigungsbutton", "barrierefreiheitserklärung", "jugendschutz"]
   - id: "mgd-devos"
     name: "MGD-DevOS"
     kind: "tool"

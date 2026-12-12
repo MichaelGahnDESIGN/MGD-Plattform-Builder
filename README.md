@@ -495,6 +495,35 @@ in Claude Code, `$notification-center` in Codex. Der Briefing-Agent empfiehlt de
 passenden Stichwörtern (`mgd-platform recommend`).
 [Skill](platform/skills/notification-center/SKILL.md)
 
+## Datenschutz-Center und Rechtsseiten
+
+Der optionale Skill `datenschutz` baut in einem bestehenden Projekt einen Datenschutzbereich
+im Admin (Anfragen nach DSGVO mit Fristen, Export und Löschung mit Protokoll, Register nach
+Art. 30, 33/34 und 28), ein fein abgestuftes, durchsuchbares Rechtesystem, ein
+Datenschutz-Menü für Nutzer und Entwürfe der Rechtsseiten, darunter Widerrufsfunktion
+(§ 356a BGB) und Kündigungsbutton (§ 312k BGB). Er funktioniert für alle Projektarten:
+Spiele (Flutter/Flame, Godot, Web, App Store/Google Play), Plattformen und Web-Apps,
+WordPress/Divi sowie statische Websites und Shops, mit einer schlanken Variante für
+lokale Offline-Spiele. Er baut nur die Seiten und Funktionen, die das Projekt braucht.
+
+Beispiele:
+
+- Im Arcanex-Projekt `/datenschutz` aufrufen – der Skill ordnet das Projekt zuerst ein
+  (Spiel, Store-Vertrieb, Konten ja/nein, In-App-Käufe, Chat) und erstellt die Checkliste
+  „nötig / nicht nötig mit Begründung“; ein kostenloses Offline-Spiel ohne Konten bekommt
+  z. B. keine AGB und keine Widerrufsbelehrung.
+- In einer Plattform mit Konten, Abo und Nutzerinhalten `/platform datenschutz` aufrufen –
+  dann entstehen Admin-Datenschutzbereich, Rechteübersicht mit Migrationstest, Nutzer-Menü
+  „Datenschutz“ und alle nötigen Rechtsseiten als Entwürfe mit `[fehlt: …]`.
+
+**Keine Rechtsberatung – Entwürfe vor Veröffentlichung juristisch prüfen lassen.**
+
+Installation: den Ordner `platform/skills/datenschutz/` aus dem Release-ZIP oder einem Klon
+dieses Repositories nach `~/.claude/skills/` (Claude Code) oder `~/.agents/skills/` (Codex)
+kopieren. Das npm-Paket der CLI enthält die Skills nicht. Aufruf: `/datenschutz` in
+Claude Code, `$datenschutz` in Codex oder `/platform datenschutz`.
+[Skill](platform/skills/datenschutz/SKILL.md)
+
 ## Projektprofil: `MGD_PLATFORM.yml`
 
 Die Datei beschreibt die Eigenschaften eines konkreten Projekts, ohne die Foundation selbst projektspezifisch zu machen.

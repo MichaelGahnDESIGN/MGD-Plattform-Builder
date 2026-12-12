@@ -1,0 +1,2 @@
+request_id,public_reference,type,channel,received_at,identity_status,identity_method,due_at,extended_until,extension_notified_at,assignee_role,status,decision,decision_reason,recipients_notified_at,completed_at
+example,REF-0001,access,form,YYYY-MM-DD,pending,confirmation via known contact address,YYYY-MM-DD,,,Example role,new,,,,

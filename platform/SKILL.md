@@ -126,6 +126,16 @@ Build a source-based compliance inventory for the declared market/jurisdiction.
 
 Never claim automatic legal compliance.
 
+### /platform datenschutz
+
+Run the `datenschutz` skill (`platform/skills/datenschutz/SKILL.md`):
+
+- Inventory the existing project first (roles, rights, audit log, export/erasure, legal pages); read only.
+- Derive a per-project checklist of the pages and functions that are actually needed, with a reason each.
+- Build the admin privacy area, searchable permissions with a migration test, and the user privacy area where accounts exist.
+- Draft legal pages with `[fehlt: …]` markers for missing data; never invent owner data.
+- Publish only after explicit owner approval, and never claim legal compliance.
+
 ### /platform security
 
 Run a project-level security gap review using the foundation's threat and control model.

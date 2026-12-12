@@ -1,0 +1,2 @@
+id,activity,purpose,legal_basis,data_subjects,data_categories,special_categories,recipients,processors,third_country_transfer,transfer_safeguard,retention,deletion_method,tom_reference,system,owner,dpia_required,last_review,next_review,status
+example,Example activity,Example purpose,Art. 6(1)(b) GDPR,Example data subjects,account metadata,no,none,Example Provider,no,,Example retention period,Example deletion method,Example TOM reference,Example system,[fehlt: owner],review-required,YYYY-MM-DD,YYYY-MM-DD,review-required

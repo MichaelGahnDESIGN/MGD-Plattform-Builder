@@ -120,6 +120,9 @@ Sie ist eine technische und organisatorische Grundlage, die hilft, relevante The
 **Du willst Datenbank und Dateien verschlüsselt sichern (Starter-Modul Backup, Cron, FTPS, Restore)?**  
 → [[30-Backup-Modul]]
 
+**Du willst einen Datenschutzbereich, feine Rechte und Rechtsseiten-Entwürfe nur dort, wo das Projekt sie braucht (Skill `datenschutz`)?**  
+→ [[31-Datenschutz-Center-und-Rechtsseiten]]
+
 **Du willst ein bestehendes Projekt migrieren?**  
 → [[13-Migration-bestehender-Projekte]]
 

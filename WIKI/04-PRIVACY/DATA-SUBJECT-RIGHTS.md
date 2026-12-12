@@ -49,3 +49,11 @@ Protect them with:
 - non-guessable link/token
 - audit
 - automatic deletion
+
+## Deadlines, recipients and audit
+
+- Deadline: one month after receipt; it may be extended by up to two further months if necessary, with notice and reason to the data subject within the first month (Art. 12(3) GDPR).
+- Notify recipients of rectification, erasure or restriction (Art. 19 GDPR).
+- Every export and erasure is written to an append-only audit log.
+
+See also: [Privacy center](PRIVACY-CENTER.md)

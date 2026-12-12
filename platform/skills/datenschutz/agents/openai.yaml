@@ -1,0 +1,6 @@
+interface:
+  display_name: Datenschutz
+  short_description: Baut Datenschutz-Center, Rechtesystem und Rechtsseiten-Entwürfe nur dort, wo das Projekt sie braucht.
+  default_prompt: Prüfe zuerst den Bestand und erstelle die Checkliste für Datenschutz-Center, Rechte und Rechtsseiten.
+policy:
+  allow_implicit_invocation: true

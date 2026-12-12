@@ -497,6 +497,33 @@ The CLI's npm package does not contain the skills. Invoke `/notification-center`
 or `$notification-center` in Codex. The briefing agent recommends the skill for matching
 keywords (`mgd-platform recommend`). See the [skill](platform/skills/notification-center/SKILL.md).
 
+## Privacy center and legal pages
+
+The optional `datenschutz` skill builds, in an existing project, an admin privacy area (GDPR
+requests with deadlines, export and erasure with an audit log, registers under Art. 30, 33/34
+and 28), fine-grained searchable permissions, a privacy menu for users and drafts of the legal
+pages, including the withdrawal function (§ 356a BGB) and the cancellation button (§ 312k BGB).
+It works for all project types: games (Flutter/Flame, Godot, web, App Store/Google Play),
+platforms and web apps, WordPress/Divi and static websites and shops, with a lean variant for
+local offline games. It builds only the pages and functions the project needs.
+
+Examples:
+
+- In the Arcanex project call `/datenschutz` (Flutter/Flame card game): the skill first
+  classifies the project (game, store distribution, accounts yes/no, in-app purchases, chat)
+  and writes the checklist "needed / not needed, with reason"; a free offline game without
+  accounts gets, for example, no terms and no withdrawal notice.
+- In a platform with accounts, subscriptions and user content call `/platform datenschutz`:
+  this produces the admin privacy area, a permissions overview with a migration test, a user
+  menu "Datenschutz" and all needed legal pages as drafts with `[fehlt: …]` markers.
+
+**No legal advice – have drafts reviewed by a lawyer before publishing.**
+
+Installation: copy the folder `platform/skills/datenschutz/` from the release ZIP or a clone of
+this repository to `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex). The CLI's
+npm package does not contain the skills. Invoke `/datenschutz` in Claude Code, `$datenschutz`
+in Codex or `/platform datenschutz`. See the [skill](platform/skills/datenschutz/SKILL.md).
+
 ## MGD skill ecosystem
 
 | Project | Purpose |

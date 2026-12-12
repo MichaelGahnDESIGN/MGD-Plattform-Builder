@@ -48,6 +48,7 @@ It is organized so humans and coding agents can enter at different depths withou
 
 - [Privacy by Design](04-PRIVACY/PRIVACY-BY-DESIGN.md)
 - [Data Subject Rights](04-PRIVACY/DATA-SUBJECT-RIGHTS.md)
+- [Privacy Center and Legal Pages](04-PRIVACY/PRIVACY-CENTER.md)
 - [Data Classification](04-PRIVACY/DATA-CLASSIFICATION.md)
 
 ## Compliance

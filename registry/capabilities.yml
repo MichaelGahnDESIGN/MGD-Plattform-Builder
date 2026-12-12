@@ -40,6 +40,58 @@ capabilities:
     audit: true
     reauthentication: true
 
+  privacy.request.read:
+    group: privacy
+    risk: high
+    audit: true
+    description: "View privacy requests, their status and deadlines."
+
+  privacy.export.create:
+    group: privacy
+    risk: high
+    audit: true
+    reauthentication: true
+    description: "Create a data export package for a privacy request."
+
+  privacy.erasure.execute:
+    group: privacy
+    risk: critical
+    audit: true
+    reauthentication: true
+    description: "Execute erasure or anonymisation of personal data."
+
+  privacy.restriction.manage:
+    group: privacy
+    risk: high
+    audit: true
+    reauthentication: true
+    description: "Set or lift a restriction of processing."
+
+  privacy.audit.read:
+    group: privacy
+    risk: high
+    audit: true
+    description: "Read the append-only privacy audit log."
+
+  privacy.register.manage:
+    group: privacy
+    risk: medium
+    audit: true
+    description: "Maintain the record of processing activities, processor register and retention periods."
+
+  privacy.breach.manage:
+    group: privacy
+    risk: critical
+    audit: true
+    reauthentication: true
+    description: "Record and assess personal data breaches and their notifications."
+
+  privacy.template.manage:
+    group: privacy
+    risk: low
+    audit: true
+    description: "Maintain answer templates for privacy requests."
+
   translations.publish:
     group: translations
     risk: medium
@@ -56,6 +108,12 @@ capabilities:
     risk: critical
     audit: true
     reauthentication: true
+
+  permissions.read:
+    group: security
+    risk: medium
+    audit: true
+    description: "Read the overview of roles, capabilities and effective permissions."
 
   accounts.suspend:
     group: accounts

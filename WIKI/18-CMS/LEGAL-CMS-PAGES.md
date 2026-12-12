@@ -22,6 +22,12 @@ restored from revisions, exported and imported** – nothing is hardcoded in tem
 | `withdrawal_button` | Widerrufs-Button-Text (snippet) | billing or store |
 | `youth_protection` | Jugendschutz | game, community, creator |
 
+A page slot existing is not the same as the page being legally required – decide per project with the checklist in `platform/skills/datenschutz/references/rechtsseiten-checkliste.md`.
+
+`withdrawal_button`: since 19 June 2026 (§ 356a BGB) this must be a working withdrawal function ("Vertrag widerrufen" → "Widerruf bestätigen" → receipt on a durable medium), not only a text snippet.
+
+Not yet profile IDs but often needed: community rules with a reporting channel (DSA) and the cancellation button for subscriptions (§ 312k BGB).
+
 Seeded texts are placeholders and must be marked *"Platzhalter – rechtlich prüfen lassen"*. The
 foundation never claims legal compliance.
 

@@ -25,6 +25,21 @@ Each project may maintain:
 - public transparency documents
 - internal evidence and review records
 
+## Templates
+
+Files in `compliance/templates/`:
+
+- `legal-sources.example.json` – legal source registry example
+- `processor-register.csv` – processors and subprocessors (Art. 28 GDPR)
+- `retention-matrix.csv` – retention periods
+- `dpia-screening.md` – DPIA screening
+- `processing-activities.csv` – record of processing activities (Art. 30 GDPR)
+- `breach-register.csv` – personal data breach register (Art. 33/34 GDPR)
+- `privacy-requests.csv` – data subject request register (reference only, no personal data)
+- `privacy-response-templates.md` – neutral answer templates for privacy requests (German draft)
+
+How to use them in a project: see the `datenschutz` skill, `platform/skills/datenschutz/SKILL.md`.
+
 ## Privacy
 
 Do not store identity documents, customer case files, credentials or private legal correspondence in a public repository.

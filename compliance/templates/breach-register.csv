@@ -1,0 +1,2 @@
+breach_id,detected_at,became_aware_at,reported_by,description,data_categories,data_subjects_count_estimate,systems,risk_assessment,authority_notified,authority_notified_at,notification_deadline_72h,late_reason,subjects_notified,subjects_notified_at,measures_taken,root_cause,owner,status,closed_at
+example,YYYY-MM-DD,YYYY-MM-DD,Example role,Example description,account metadata,0,Example system,review-required,no,YYYY-MM-DD,YYYY-MM-DD,,no,YYYY-MM-DD,Example measures,Example root cause,Example role,review-required,YYYY-MM-DD

@@ -2,6 +2,18 @@
   "$schema": "./schema/release-notes.schema.json",
   "entries": [
     {
+      "version": "0.15.0",
+      "status": "pre-alpha",
+      "date": "2026-12-12",
+      "audience": [
+        "backoffice",
+        "frontend"
+      ],
+      "type": "feature",
+      "title": "Datenschutz-Center und Rechtsseiten als Baustein für alle Projektarten",
+      "items": []
+    },
+    {
       "version": "0.14.0",
       "status": "pre-alpha",
       "date": "2026-10-29",
