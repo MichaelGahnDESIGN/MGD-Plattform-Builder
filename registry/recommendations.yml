@@ -37,6 +37,15 @@ recommendations:
     reason: "Wenn dieser Kommentarstil ausdrücklich gewünscht ist; keine Änderung der Programmlogik."
     when:
       keywords: ["code-kommentare", "kommentarstil", "michaels stil"]
+  - id: "mgd-stripe-settings"
+    name: "Stripe-Einstellungen"
+    kind: "skill"
+    url: "https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/blob/main/platform/skills/stripe-settings/SKILL.md"
+    license: "MIT"
+    summary: "Stripe im Backoffice mit sichtbarem Speicherstatus und Verbindungsprüfung."
+    reason: "Trennt Sandbox und Live, Kontoprüfung, Webhook und Verkaufsfreigabe."
+    when:
+      keywords: ["stripe"]
   - id: "mgd-notification-center"
     name: "MGD Notification Center"
     kind: "skill"

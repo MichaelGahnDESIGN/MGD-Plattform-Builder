@@ -14,6 +14,15 @@ The backoffice settings page offers:
 
 Profile: `settings.searchable: true`, `settings.filterable: true` (disabling either is an error).
 
+## Stripe for projects using this provider
+
+Add a searchable **Payments → Stripe** section following the
+[Stripe settings skill](../../platform/skills/stripe-settings/SKILL.md).
+Only index field labels and help text. Never index values. Keep payment credentials out
+of the general settings registry and its exports. Separate the active mode from the
+edited environment. Show individual storage states, connection results and webhook
+delivery status at the relevant controls.
+
 ## Light and dark mode
 
 Every template ships a light **and** a dark variant. Backoffice → Settings → Darstellung:

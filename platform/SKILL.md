@@ -17,6 +17,14 @@ timeline, credits (people + components), editable legal/CMS pages with revisions
 export/import, searchable and filterable settings, light **and** dark variants, editable design
 tokens. Never ask whether to build them – only how to configure them.
 
+## Stripe settings when Stripe is selected
+
+During briefing, init, template generation, updates and audits, check which payment provider
+the project uses. If Stripe is selected, follow [stripe-settings](skills/stripe-settings/SKILL.md).
+Implement searchable settings with per-field storage status, visible save and connection results,
+session recovery and independent webhook status. Editing Live must never switch the operating mode.
+For audits, report gaps without changing production. Do not introduce Stripe for other providers.
+
 ## Mandatory companions (every project)
 
 Living documentation (`living-documentation` skill, folder `DOKUMENTATION/`), Graphify (`graphify`,

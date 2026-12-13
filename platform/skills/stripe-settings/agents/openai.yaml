@@ -1,0 +1,6 @@
+interface:
+  display_name: Stripe-Einstellungen
+  short_description: Sichere Stripe-Einstellungen mit sichtbaren Prüfergebnissen
+  default_prompt: Erstelle mit $stripe-settings die Verwaltung für Sandbox und Live. Zeige den Speicherstand, das Testergebnis und den Webhook getrennt. Behalte den Betriebsmodus bei.
+policy:
+  allow_implicit_invocation: true

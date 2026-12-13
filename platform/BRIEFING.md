@@ -24,6 +24,12 @@ mgd-platform recommend ./mein-projekt         # suggests MGD skills, tools and p
 5. **Close the briefing.** Set `briefing.completed: true` and the date, list remaining
    questions in `briefing.open_questions`, then run `mgd-platform validate` and `doctor`.
 
+## Payment provider
+
+For billing or store projects, clarify the chosen provider. If Stripe is selected, use
+[stripe-settings](skills/stripe-settings/SKILL.md) and agree on who may inspect status,
+save credentials, test the connection and authorize Live. Never put keys in the briefing.
+
 ## Mandatory features – never ask *whether*, only *how*
 
 These are always part of every project. The briefing only clarifies their configuration:

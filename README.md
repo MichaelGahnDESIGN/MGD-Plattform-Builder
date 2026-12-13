@@ -480,6 +480,16 @@ Claude Code: `/code-kommentare [Datei oder Bereich]`; Codex:
 [Installation, Beispiele und Divi-Ablageorte](WIKI/Code-Kommentare.md) ·
 [Skill](platform/skills/code-kommentare/SKILL.md)
 
+## Stripe im Backoffice
+
+Bei Projekten mit Stripe nutzt `/platform` den Baustein
+[Stripe-Einstellungen](platform/skills/stripe-settings/SKILL.md).
+Unter **Einstellungen → Zahlungen → Stripe** sehen Administratoren pro Umgebung,
+welche Felder gespeichert sind, wann die Kontoprüfung stattfand und ob der Webhook
+bestätigt ist. Beim Bearbeiten des Live-Zugangs bleibt die Sandbox aktiv, sofern das
+Projekt im Testbetrieb läuft. Der Skill liefert Vorgaben und ein getestetes Beispiel
+für die Anzeige. Er verändert keine bestehenden Zahlungskonten.
+
 ## Notification Center: Glocke und Posteingang
 
 Der optionale Skill `notification-center` hilft beim Bau einer Glocke oder eines
