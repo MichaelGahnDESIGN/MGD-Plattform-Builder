@@ -17,6 +17,14 @@ timeline, credits (people + components), editable legal/CMS pages with revisions
 export/import, searchable and filterable settings, light **and** dark variants, editable design
 tokens. Never ask whether to build them – only how to configure them.
 
+## Login building block (every project with accounts)
+
+Every project with accounts gets the standard login from [anmeldung](skills/anmeldung/SKILL.md):
+optional login by e-mail one-time code (6 digits, 15 minutes, single use, max. 5 attempts, stored only as
+HMAC, never reveals whether an account exists), the password login as fallback, and a second factor by
+TOTP or passkey (WebAuthn, e.g. Apple Passwords). Without working mail delivery the code option is hidden.
+Inventory existing sessions, 2FA and mail first and extend them. Never ask whether to build it – only how.
+
 ## Stripe settings when Stripe is selected
 
 During briefing, init, template generation, updates and audits, check which payment provider
@@ -143,6 +151,11 @@ Run the `datenschutz` skill (`platform/skills/datenschutz/SKILL.md`):
 - Build the admin privacy area, searchable permissions with a migration test, and the user privacy area where accounts exist.
 - Draft legal pages with `[fehlt: …]` markers for missing data; never invent owner data.
 - Publish only after explicit owner approval, and never claim legal compliance.
+
+### /platform anmeldung
+
+Run the `anmeldung` skill (`platform/skills/anmeldung/SKILL.md`): inventory sessions, 2FA and mail,
+write the mandatory tests first, then add e-mail one-time code, password fallback and passkeys.
 
 ### /platform security
 

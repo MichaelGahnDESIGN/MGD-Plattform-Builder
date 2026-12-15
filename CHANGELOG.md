@@ -6,6 +6,11 @@ The format follows the spirit of Keep a Changelog and semantic versioning.
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-15
+
+- Neuer Standardbaustein und Skill `anmeldung` (`platform/skills/anmeldung/`) für jedes Projekt mit Konten: optionaler Login per E-Mail-Einmalcode (6 Ziffern, 15 Minuten, einmalig, max. 5 Versuche, nur als HMAC gespeichert, keine Auskunft über Konten), Passwort-Login als Ausweg, zweiter Faktor per TOTP oder Passkey (WebAuthn, z. B. Apple Passwörter). Ohne Mailversand wird die Code-Option ausgeblendet. Aufruf `/anmeldung`, `$anmeldung` oder `/platform anmeldung`.
+- Prüfliste `references/webauthn-pruefung.md` (Challenge, clientDataJSON, authenticatorData, Zähler, ES256/RS256), Pflicht-Tests, Stack-Hinweise. Empfehlung `mgd-anmeldung` im Briefing. Doku [WIKI 32 · Anmeldung](wiki/32-Anmeldung-Einmalcode-und-Passkeys.md). Test `test/anmeldung-skill.test.js`.
+
 ## [0.15.0] - 2026-12-12
 
 - Neuer Skill `datenschutz` (`platform/skills/datenschutz/`) für alle Projektarten (Spiele mit Flutter/Flame, Godot, Web und App Store/Google Play; Plattformen und Web-Apps; WordPress/Divi; Shops; statische Seiten; schlanke Variante für Offline-Spiele). Ablauf: Projekt-Einordnung → Bestandsaufnahme → Checkliste „nötig / nicht nötig mit Begründung“ → Plan und Freigabe → Umsetzung. Aufruf `/datenschutz`, `$datenschutz` oder neuer Modus `/platform datenschutz`.

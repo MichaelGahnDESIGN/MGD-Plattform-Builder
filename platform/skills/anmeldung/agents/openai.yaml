@@ -1,0 +1,6 @@
+interface:
+  display_name: Anmeldung
+  short_description: Baut den Standard-Login mit E-Mail-Einmalcode, Passwort-Ausweg sowie TOTP und Passkeys als zweitem Faktor.
+  default_prompt: Prüfe zuerst Sitzungen, 2FA und Mailversand und plane dann Einmalcode-Login und Passkeys mit Tests zuerst.
+policy:
+  allow_implicit_invocation: true

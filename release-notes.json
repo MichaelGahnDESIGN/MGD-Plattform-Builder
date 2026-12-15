@@ -2,6 +2,18 @@
   "$schema": "./schema/release-notes.schema.json",
   "entries": [
     {
+      "version": "0.16.0",
+      "status": "pre-alpha",
+      "date": "2026-12-15",
+      "audience": [
+        "backoffice",
+        "frontend"
+      ],
+      "type": "feature",
+      "title": "Anmeldung mit E-Mail-Einmalcode und Passkeys als Standardbaustein",
+      "items": []
+    },
+    {
       "version": "0.15.0",
       "status": "pre-alpha",
       "date": "2026-12-12",

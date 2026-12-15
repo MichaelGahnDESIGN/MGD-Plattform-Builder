@@ -123,6 +123,9 @@ Sie ist eine technische und organisatorische Grundlage, die hilft, relevante The
 **Du willst einen Datenschutzbereich, feine Rechte und Rechtsseiten-Entwürfe nur dort, wo das Projekt sie braucht (Skill `datenschutz`)?**  
 → [[31-Datenschutz-Center-und-Rechtsseiten]]
 
+**Du willst die Standard-Anmeldung mit E-Mail-Code, Passwort-Ausweg, TOTP und Passkeys (Skill `anmeldung`)?**  
+→ [[32-Anmeldung-Einmalcode-und-Passkeys]]
+
 **Du willst ein bestehendes Projekt migrieren?**  
 → [[13-Migration-bestehender-Projekte]]
 
