@@ -12,6 +12,7 @@
 * [[25-Lizenz-Label-Whitelabel-und-Module]]
 * [[30-Backup-Modul]]
 * [[31-Datenschutz-Center-und-Rechtsseiten]]
+* [[32-Anmeldung-Einmalcode-und-Passkeys]]
 * [[27-Begleiter-Living-Documentation-Graphify-Todo]]
 
 **Werkzeuge**

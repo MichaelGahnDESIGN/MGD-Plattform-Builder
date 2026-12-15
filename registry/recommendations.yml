@@ -65,6 +65,16 @@ recommendations:
     when:
       features: ["accounts", "billing", "store"]
       keywords: ["datenschutz", "dsgvo", "gdpr", "privacy", "impressum", "rechtsseiten", "widerruf", "agb", "cookie", "kündigungsbutton", "barrierefreiheitserklärung", "jugendschutz"]
+  - id: "mgd-anmeldung"
+    name: "MGD Anmeldung: E-Mail-Einmalcode, TOTP und Passkeys"
+    kind: "skill"
+    url: "https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/blob/main/platform/skills/anmeldung/SKILL.md"
+    license: "MIT"
+    summary: "Standard-Login für Konten: optionaler E-Mail-Einmalcode, Passwort als Ausweg, zweiter Faktor per TOTP oder Passkey."
+    reason: "Wenn das Projekt Konten hat; verrät nie, ob ein Konto existiert, und bietet ohne Mailversand Passwort plus TOTP/Passkey."
+    when:
+      features: ["accounts"]
+      keywords: ["login", "anmeldung", "einmalcode", "magic link", "otp", "passkey", "webauthn", "2fa", "totp", "apple passwörter"]
   - id: "mgd-devos"
     name: "MGD-DevOS"
     kind: "tool"
