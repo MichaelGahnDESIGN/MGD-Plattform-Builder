@@ -146,8 +146,6 @@ return static function (Router $router, App $app): void {
 
     $license = new LicenseController($app);
     $router->get('/admin/license', [$license, 'index']);
-    $router->post('/admin/license/whitelabel', [$license, 'saveWhitelabel']);
-    $router->post('/admin/license/whitelabel/remove', [$license, 'removeWhitelabel']);
 
     $modules = new ModulesController($app);
     $router->get('/admin/modules', [$modules, 'index']);

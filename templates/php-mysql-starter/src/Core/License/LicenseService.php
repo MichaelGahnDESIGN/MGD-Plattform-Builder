@@ -7,19 +7,14 @@ namespace MGD\Starter\Core\License;
 use Throwable;
 
 /**
- * Beantwortet: Ist für dieses Projekt eine Whitelabel-Lizenz aktiv? Ist ein Modul lizenziert?
- * Ohne gültigen, signierten Schlüssel für den aktuellen Host bleibt das Label Pflicht.
+ * Beantwortet: Ist ein Modul lizenziert? Das Label ist immer Pflicht (es gibt keine Whitelabel-Lizenz).
  */
 final class LicenseService
 {
-    private ?LicenseGrant $whitelabel = null;
-    private bool $whitelabelResolved = false;
-
     public function __construct(
         private readonly LicenseRepository $repository,
         private readonly LicenseKey $keys,
         private readonly string $host,
-        private readonly string $configuredWhitelabelKey = '',
     ) {
     }
 
@@ -37,24 +32,6 @@ final class LicenseService
     public function host(): string
     {
         return $this->host;
-    }
-
-    public function whitelabel(): ?LicenseGrant
-    {
-        if ($this->whitelabelResolved) {
-            return $this->whitelabel;
-        }
-
-        $this->whitelabelResolved = true;
-        $key = $this->configuredWhitelabelKey !== '' ? $this->configuredWhitelabelKey : $this->storedWhitelabelKey();
-        $grant = $key !== '' ? $this->validate($key, LicenseGrant::TYPE_WHITELABEL) : null;
-
-        return $this->whitelabel = $grant;
-    }
-
-    public function isWhitelabel(): bool
-    {
-        return $this->whitelabel() !== null;
     }
 
     /**
@@ -80,11 +57,6 @@ final class LicenseService
         $key = $this->safeFind(LicenseGrant::TYPE_MODULE, $moduleId);
 
         return $key !== '' ? $this->validate($key, LicenseGrant::TYPE_MODULE, $moduleId) : null;
-    }
-
-    private function storedWhitelabelKey(): string
-    {
-        return $this->safeFind(LicenseGrant::TYPE_WHITELABEL, LicenseRepository::WHITELABEL_SUBJECT);
     }
 
     private function safeFind(string $kind, string $subject): string

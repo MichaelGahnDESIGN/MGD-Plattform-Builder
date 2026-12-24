@@ -122,7 +122,7 @@ Seit 0.6.0 außerdem enthalten:
 * **Medienbibliothek** (JPG, PNG, WebP, GIF, PDF; MIME-Prüfung, zufällige Dateinamen, Bilder ohne Metadaten neu gespeichert, Auswahl für Logos und OG-Bild)
 * **GrapesJS vollständig**: HTML, CSS (bereinigt und auf den Seiteninhalt begrenzt) und Projektdaten werden gespeichert, inkl. Revisionen und Export/Import
 * **Updater-Kanäle**: Kanal wird an das Manifest übergeben, Manifest mit `channels` (stable, beta, alpha, lts) wird unterstützt
-* **„powered by“-Label, Lizenzseite und Module** – siehe [[25-Lizenz-Label-Whitelabel-und-Module]]
+* **„powered by“-Label, Lizenzseite und Module** – siehe [[25-Lizenz-Label-und-Module]]
 
 > [!NOTE]
 > Pre-Alpha: Andere Sitzungen eines Kontos werden bei Passwortänderung nicht zentral beendet; die Medien-Verwendungsprüfung berücksichtigt keine alten Revisionen. Siehe `templates/php-mysql-starter/README.md`.

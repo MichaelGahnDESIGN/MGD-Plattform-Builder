@@ -9,7 +9,7 @@
 **AI-CMS**
 * [[23-AI-CMS-Pflichtfunktionen]]
 * [[24-Briefing-Templates-und-Empfehlungen]]
-* [[25-Lizenz-Label-Whitelabel-und-Module]]
+* [[25-Lizenz-Label-und-Module]]
 * [[30-Backup-Modul]]
 * [[31-Datenschutz-Center-und-Rechtsseiten]]
 * [[32-Anmeldung-Einmalcode-und-Passkeys]]

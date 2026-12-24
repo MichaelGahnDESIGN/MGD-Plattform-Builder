@@ -197,7 +197,6 @@ final class App
             new LicenseRepository($this->databases->core()),
             new LicenseKey(),
             LicenseService::hostFrom($this->config->string('app.url'), (string) ($_SERVER['HTTP_HOST'] ?? '')),
-            $this->config->string('license.whitelabel_key'),
         );
     }
 
@@ -207,11 +206,11 @@ final class App
     }
 
     /**
-     * Pflicht-Label nach MGD-Lizenz. Entfällt nur mit gültiger Whitelabel-Lizenz.
+     * Pflicht-Label nach MGD-Lizenz (immer an, keine Whitelabel-Lizenz).
      */
     public function poweredBy(): PoweredBy
     {
-        return new PoweredBy($this->licenses()->isWhitelabel(), $this->settings()->string('license.powered_by_align'));
+        return new PoweredBy($this->settings()->string('license.powered_by_align'));
     }
 
     public function modules(): ModuleManager

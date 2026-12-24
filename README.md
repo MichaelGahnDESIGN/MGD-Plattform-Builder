@@ -86,7 +86,7 @@ Das Projekt heißt jetzt **MGD-Plattform-Builder**. Neu:
 |---|---|
 | **Lizenz** | Dual-Lizenz: CLI, Schemas und Doku bleiben MIT; Starter-Templates, Referenzplattform und Label stehen unter der [MGD-Lizenz](MGD-Lizenz.md). Details: [LICENSING.md](LICENSING.md) |
 | **„powered by“-Label** | Pflicht-Label „powered by: Michael Gahn DESIGN“ mit Logo und Link (neuer Tab) im Footer, auf Landingpages, beim Login, im Backoffice und in den Einstellungen, dazu die Seite **Einstellungen › Lizenz** |
-| **Whitelabel** | Label entfällt nur mit Whitelabel-Lizenz (500 €, einmalig pro Projekt/Domain), nachgewiesen durch einen signierten Schlüssel |
+| **Kein Whitelabel** | Label und Hinweise auf Michael Gahn DESIGN dürfen nicht entfernt werden; es gibt keine Whitelabel-Lizenz |
 | **Benutzerverwaltung** | Benutzer anlegen, Rollen, sperren, löschen, Mein Konto, optionaler Passwort-Reset per E-Mail |
 | **Medienbibliothek** | sichere Uploads (Bilder, PDF) mit MIME-Prüfung und Neukodierung ohne Metadaten |
 | **GrapesJS** | speichert HTML, CSS und Projektdaten, inkl. Revisionen und Export/Import |
@@ -95,7 +95,7 @@ Das Projekt heißt jetzt **MGD-Plattform-Builder**. Neu:
 
 Mehr zum Backup-Modul: [WIKI 30 · Backup-Modul](https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/wiki/30-Backup-Modul)
 
-Mehr: [Lizenz, Label, Whitelabel und Module](https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/wiki/25-Lizenz-Label-Whitelabel-und-Module)
+Mehr: [Lizenz, Label und Module](https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder/wiki/25-Lizenz-Label-Whitelabel-und-Module)
 
 ---
 
@@ -975,7 +975,7 @@ ECC Core ergänzt Planung, Tests, Fehlersuche und Security-Review. Vor Einrichtu
 Dual lizenziert, siehe [LICENSING.md](LICENSING.md):
 
 - **MIT** ([LICENSE](LICENSE)): CLI, Validator, Schemas, Registries, Skripte, Dokumentation
-- **MGD-Lizenz** ([MGD-Lizenz.md](MGD-Lizenz.md)): Starter-Templates, Referenzplattform, „powered by“-Label und daraus erstellte Projekte. Pflicht-Label „powered by: Michael Gahn DESIGN“; Entfernen nur mit Whitelabel-Lizenz (500 €, einmalig pro Projekt/Domain)
+- **MGD-Lizenz** ([MGD-Lizenz.md](MGD-Lizenz.md)): Starter-Templates, Referenzplattform, „powered by“-Label und daraus erstellte Projekte. Pflicht-Label „powered by: Michael Gahn DESIGN“; Entfernen nicht erlaubt (keine Whitelabel-Lizenz)
 
 Versionen bis 0.5.1 bleiben MIT.
 

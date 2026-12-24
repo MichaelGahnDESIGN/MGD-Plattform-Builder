@@ -74,11 +74,11 @@ final class AdminLayout
     }
 
     /**
-     * Warnt Admins, wenn Lizenztext, Label oder Logos verändert wurden (ohne Whitelabel-Lizenz).
+     * Warnt Admins, wenn Lizenztext, Label oder Logos verändert wurden.
      */
     private function licenseNotice(User $user): string
     {
-        if (!$user->can(Role::Admin) || $this->app->licenses()->isWhitelabel()) {
+        if (!$user->can(Role::Admin)) {
             return '';
         }
 
@@ -89,7 +89,7 @@ final class AdminLayout
         }
 
         return Ui::notice('Lizenzverstoß: Folgende Dateien des Pflicht-Labels bzw. der MGD-Lizenz wurden verändert oder fehlen: '
-            . implode(', ', $violations) . '. Bitte wiederherstellen oder eine Whitelabel-Lizenz hinterlegen.', 'danger');
+            . implode(', ', $violations) . '. Bitte wiederherstellen.', 'danger');
     }
 
     private function navigation(User $user, string $active): string

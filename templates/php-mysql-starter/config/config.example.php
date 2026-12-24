@@ -63,11 +63,6 @@ return [
         'passive' => true,
     ],
 
-    'license' => [
-        // Optional: Whitelabel-Schlüssel (MGD1.…) hier statt im Backoffice hinterlegen.
-        // Ohne gültigen, signierten Schlüssel für diese Domain bleibt das Label Pflicht (MGD-Lizenz).
-        'whitelabel_key' => '',
-    ],
     'install' => [
         // Web-Installer (/install) nur mit diesem Token (mind. 16 Zeichen). Nach der Installation leeren.
         'token' => 'change-me',

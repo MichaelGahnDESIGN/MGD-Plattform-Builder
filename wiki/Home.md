@@ -114,8 +114,8 @@ Sie ist eine technische und organisatorische Grundlage, die hilft, relevante The
 **Du willst ein AI-generiertes CMS mit allen Pflichtfunktionen aufsetzen?**  
 → [[23-AI-CMS-Pflichtfunktionen]] und [[24-Briefing-Templates-und-Empfehlungen]]
 
-**Du willst wissen, wie Lizenz, „powered by“-Label, Whitelabel und Module funktionieren?**  
-→ [[25-Lizenz-Label-Whitelabel-und-Module]]
+**Du willst wissen, wie Lizenz, „powered by“-Label und Module funktionieren?**  
+→ [[25-Lizenz-Label-und-Module]]
 
 **Du willst Datenbank und Dateien verschlüsselt sichern (Starter-Modul Backup, Cron, FTPS, Restore)?**  
 → [[30-Backup-Modul]]

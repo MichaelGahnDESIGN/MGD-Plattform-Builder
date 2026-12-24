@@ -1,4 +1,4 @@
-# Licensing, "powered by" Label, White-label and Modules
+# Licensing, "powered by" Label and Modules
 
 Since 0.6.0 the MGD-Plattform-Builder is **dual licensed** (see [`LICENSING.md`](../../LICENSING.md)):
 
@@ -29,26 +29,20 @@ automatic. The label is rendered by `src/Core/License/PoweredBy.php` and styled 
 ## License page
 
 **Backoffice › Settings › License** (`/admin/license`) shows the label, the complete `MGD-Lizenz.md`, the current
-domain, the white-label status and the integrity status. Admins can enter or remove a white-label key.
+domain, and the integrity status.
 
 ## Integrity check
 
 `LicenseIntegrity` compares SHA-256 hashes of `MGD-Lizenz.md`, `PoweredBy.php`, `powered-by.css` and both logos. If
-something was changed without a valid white-label key, admins see a warning on every backoffice page.
+something was changed, admins see a warning on every backoffice page.
 `mgd-platform template check` (CI) fails if a template's license copy differs from the root license or a hash does
 not match. Maintainers refresh hashes with `node scripts/update-license-hashes.js`.
 
 Open source code can always be modified – the check provides transparency and evidence, the license provides the rule.
 
-## White-label license
+## No white-label license
 
-- EUR 500, one-time, per project and its domains.
-- Proven by a signed key: `MGD1.<base64url payload>.<base64url Ed25519 signature>`.
-- Payload: `type` (`whitelabel`), `project_id`, `domains` (exact or `*.example.org`), `licensee`, `issued_at`,
-  optional `expires_at`.
-- The public key is built into `LicenseKey::PUBLIC_KEY`; only the licensor holds the private key.
-- The key is valid for the host of `app.base_url` (or the request host if `base_url` is empty).
-- Stored in the `licenses` table via the license page, or in `config.php` under `license.whitelabel_key`.
+There is no white-label license. The label, the license page and notices for Michael Gahn DESIGN, michael-gahn.de and theme.michael-gahn.de must not be removed or altered.
 
 ## Modules (free and paid)
 
