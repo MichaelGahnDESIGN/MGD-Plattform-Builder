@@ -25,6 +25,6 @@ mandatory "powered by: Michael Gahn DESIGN" label and the Settings › License p
 
 Details: [WIKI/18-CMS/LICENSING.md](WIKI/18-CMS/LICENSING.md)
 
-## Verweis auf den MGD-Lizenzvertrag (Entwurf)
+## Verweis auf den MGD-Lizenzvertrag
 
-Die Starter-Templates und die Referenzplattform (`LicenseRef-MGD`, Datei `MGD-Lizenz.md`) werden künftig auf den zentralen **MGD-Lizenzvertrag** (https://theme.michael-gahn.de/lizenzvertrag, ab Veröffentlichung) verwiesen. Neue Produkte aus Vorlagen und Generatoren bekommen automatisch Lizenzdatei, Header und Verweis; die Checkliste steht in `docs/LIZENZ-CHECKLISTE-NEUE-PRODUKTE.md`. Bestehende MIT-Versionen (bis 0.5.1) bleiben unverändert. _Entwurf, anwaltlich zu prüfen._
+Die Starter-Templates und die Referenzplattform (`LicenseRef-MGD`, Datei `MGD-Lizenz.md`) werden künftig auf den zentralen **MGD-Lizenzvertrag** (https://theme.michael-gahn.de/lizenzvertrag) verwiesen. Neue Produkte aus Vorlagen und Generatoren bekommen automatisch Lizenzdatei, Header und Verweis; die Checkliste steht in `docs/LIZENZ-CHECKLISTE-NEUE-PRODUKTE.md`. Bestehende MIT-Versionen (bis 0.5.1) bleiben unverändert. _Keine Rechtsberatung._
