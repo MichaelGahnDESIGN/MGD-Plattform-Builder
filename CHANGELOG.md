@@ -6,6 +6,10 @@ The format follows the spirit of Keep a Changelog and semantic versioning.
 
 ## [Unreleased]
 
+## [0.16.1] - 2026-12-24
+
+- Lizenz: Die Starter-Templates verweisen auf den zentralen MGD-Lizenzvertrag (theme.michael-gahn.de/lizenzvertrag). Die Whitelabel-Lizenz (500 €), die Schlüsselprüfung und die Eingabemaske im Starter sind gestrichen; Label und Lizenzseite bleiben Pflicht. Neue Checkliste `docs/LIZENZ-CHECKLISTE-NEUE-PRODUKTE.md` für neue Produkte. Bestehende MIT-Versionen (bis 0.5.1) bleiben unverändert.
+
 ## [0.16.0] - 2026-12-15
 
 - Neuer Standardbaustein und Skill `anmeldung` (`platform/skills/anmeldung/`) für jedes Projekt mit Konten: optionaler Login per E-Mail-Einmalcode (6 Ziffern, 15 Minuten, einmalig, max. 5 Versuche, nur als HMAC gespeichert, keine Auskunft über Konten), Passwort-Login als Ausweg, zweiter Faktor per TOTP oder Passkey (WebAuthn, z. B. Apple Passwörter). Ohne Mailversand wird die Code-Option ausgeblendet. Aufruf `/anmeldung`, `$anmeldung` oder `/platform anmeldung`.

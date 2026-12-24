@@ -2,6 +2,18 @@
   "$schema": "./schema/release-notes.schema.json",
   "entries": [
     {
+      "version": "0.16.1",
+      "status": "pre-alpha",
+      "date": "2026-12-24",
+      "audience": [
+        "backoffice",
+        "frontend"
+      ],
+      "type": "fix",
+      "title": "Lizenz: Verweis auf den MGD-Lizenzvertrag, Whitelabel-Lizenz gestrichen",
+      "items": []
+    },
+    {
       "version": "0.16.0",
       "status": "pre-alpha",
       "date": "2026-12-15",
