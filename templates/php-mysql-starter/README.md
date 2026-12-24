@@ -183,7 +183,7 @@ storage/           Sicherungen, Logs, Exporte (nicht öffentlich)
 tests/smoke.php    Smoke-Test (Teilprüfungen in tests/smoke/)
 ```
 
-## Lizenz, „powered by“-Label und Whitelabel
+## Lizenz und „powered by“-Label
 
 Der Starter steht unter der [MGD-Lizenz](MGD-Lizenz.md). Websites dürfen frei genutzt werden, auch gewerblich.
 Dafür zeigt jede Installation das Label **„powered by: Michael Gahn DESIGN“** (Logo, Link auf michael-gahn.de in
@@ -191,8 +191,7 @@ neuem Tab) im öffentlichen Footer, auf öffentlichen und privaten Landingpages,
 den Einstellungen, außerdem die Seite **Einstellungen › Lizenz** mit dem vollständigen Lizenztext.
 
 - Gestaltbar ist nur die Ausrichtung (Einstellungen › Lizenz: links, Mitte, rechts); Light/Dark passt sich automatisch an.
-- Label und Lizenzseite entfallen nur mit einer **Whitelabel-Lizenz** (500 €, einmalig pro Projekt/Domain). Den signierten
-  Schlüssel (`MGD1.…`) unter Einstellungen › Lizenz oder in `config.php` (`license.whitelabel_key`) eintragen.
+- Es gibt keine Whitelabel-Lizenz: Label und Lizenzseite bleiben.
 - Werden Lizenztext, Label oder Logos verändert, zeigt das Backoffice Admins einen Warnhinweis.
 
 ## Module

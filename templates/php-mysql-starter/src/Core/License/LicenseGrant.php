@@ -9,7 +9,6 @@ namespace MGD\Starter\Core\License;
  */
 final class LicenseGrant
 {
-    public const TYPE_WHITELABEL = 'whitelabel';
     public const TYPE_MODULE = 'module';
 
     /**
@@ -34,7 +33,7 @@ final class LicenseGrant
         $type = $payload['type'] ?? null;
         $domains = $payload['domains'] ?? null;
 
-        if (!in_array($type, [self::TYPE_WHITELABEL, self::TYPE_MODULE], true) || !is_array($domains) || $domains === []) {
+        if (!in_array($type, [self::TYPE_MODULE], true) || !is_array($domains) || $domains === []) {
             return null;
         }
 

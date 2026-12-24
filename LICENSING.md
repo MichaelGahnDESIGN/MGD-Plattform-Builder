@@ -17,12 +17,14 @@ Der MGD-Plattform-Builder ist **dual lizenziert**. / The MGD-Plattform-Builder i
 - Aus Starter-Templates erstellte Websites und Plattformen dürfen frei genutzt werden, auch gewerblich.
 - Sie zeigen das Pflicht-Label **„powered by: Michael Gahn DESIGN“** (Footer, öffentliche und private
   Landingpages, Login, Backoffice-Footer, Einstellungen) und die Seite **Einstellungen › Lizenz**.
-- Label und Lizenzseite entfallen nur mit einer **Whitelabel-Lizenz** (500 €, einmalig pro Projekt/Domain),
-  nachgewiesen durch einen signierten Lizenzschlüssel.
+- Label, Lizenzseite und Hinweise auf Michael Gahn DESIGN dürfen nicht entfernt werden. Es gibt keine Whitelabel-Lizenz.
 - Versionen bis einschließlich 0.5.1 wurden vollständig unter MIT veröffentlicht und bleiben für diese Versionen MIT.
 
 Websites built from starter templates may be used freely, including commercially, while showing the
-mandatory "powered by: Michael Gahn DESIGN" label and the Settings › License page. Removal requires a
-white-label license (EUR 500, one-time per project/domain). Versions up to 0.5.1 remain MIT.
+mandatory "powered by: Michael Gahn DESIGN" label and the Settings › License page. There is no white-label license; the label must stay. Versions up to 0.5.1 remain MIT.
 
 Details: [WIKI/18-CMS/LICENSING.md](WIKI/18-CMS/LICENSING.md)
+
+## Verweis auf den MGD-Lizenzvertrag
+
+Die Starter-Templates und die Referenzplattform (`LicenseRef-MGD`, Datei `MGD-Lizenz.md`) werden künftig auf den zentralen **MGD-Lizenzvertrag** (https://theme.michael-gahn.de/lizenzvertrag) verwiesen. Neue Produkte aus Vorlagen und Generatoren bekommen automatisch Lizenzdatei, Header und Verweis; die Checkliste steht in `docs/LIZENZ-CHECKLISTE-NEUE-PRODUKTE.md`. Bestehende MIT-Versionen (bis 0.5.1) bleiben unverändert. _Keine Rechtsberatung._

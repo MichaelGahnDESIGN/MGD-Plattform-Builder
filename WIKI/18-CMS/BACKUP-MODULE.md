@@ -192,4 +192,4 @@ MGD_TEST_DB_HOST=127.0.0.1 MGD_TEST_DB_PORT=3306 MGD_TEST_DB_NAME=mgd_backup_e2e
 
 `npm test` also runs the database-free PHP tests when PHP with `sodium`, `zlib`, `curl` and `pdo_sqlite` is available (otherwise they are skipped).
 
-See also: [Licensing, label, white-label and modules](LICENSING.md) · [Backup & Restore](../06-OPERATIONS/BACKUP-RESTORE.md) · [Privacy by Design](../04-PRIVACY/PRIVACY-BY-DESIGN.md)
+See also: [Licensing, label, label and modules](LICENSING.md) · [Backup & Restore](../06-OPERATIONS/BACKUP-RESTORE.md) · [Privacy by Design](../04-PRIVACY/PRIVACY-BY-DESIGN.md)

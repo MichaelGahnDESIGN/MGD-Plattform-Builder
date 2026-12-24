@@ -32,15 +32,9 @@ jeweils nur unter den Bedingungen dieser Lizenz.
 2. Im Backoffice muss unter **Einstellungen › Lizenz** eine Seite vorhanden sein, die das Label und diesen Lizenztext vollständig und unverändert anzeigt.
 3. Label, Logo, Link, Lizenzseite und diese Datei dürfen nicht entfernt, verändert, verdeckt, verkleinert, unkenntlich gemacht oder durch technische Mittel (z. B. CSS, JavaScript, Konfiguration, Filter) ausgeblendet werden. Erlaubt ist nur die in der Software vorgesehene Ausrichtung (links, Mitte, rechts) und die automatische Anpassung an Light- und Dark-Mode.
 
-## 4. Whitelabel-Lizenz
+## 4. Keine Whitelabel-Lizenz
 
-Label und Lizenzseite dürfen nur entfernt oder ersetzt werden, wenn für das betreffende Projekt eine **Whitelabel-Lizenz** des Lizenzgebers erworben wurde. Eine Whitelabel-Lizenz
-
-- gilt für genau ein Projekt und die darin genannten Domains,
-- wird einmalig bezahlt (Preis: 500 €; es gelten die beim Kauf genannten Konditionen) und
-- wird durch einen vom Lizenzgeber digital signierten Lizenzschlüssel nachgewiesen.
-
-Ohne gültigen Lizenzschlüssel gelten die Pflichten aus Abschnitt 3 unverändert.
+Es gibt keine Whitelabel-Lizenz. Label, Lizenzseite, Hinweise auf Michael Gahn DESIGN, michael-gahn.de und theme.michael-gahn.de dürfen nicht entfernt, ersetzt oder verändert werden. Wer das Label nicht zeigen will, darf die Software nicht verwenden.
 
 ## 5. Kostenpflichtige Module und Templates
 
@@ -48,7 +42,7 @@ Kostenpflichtige Module, Templates und Erweiterungen des Lizenzgebers sind nicht
 
 ## 6. Weitergabe
 
-Wer die lizenzierte Software oder ein daraus erstelltes Projekt weitergibt, muss diese Lizenz beifügen und die Pflichten aus Abschnitt 3 an den Empfänger weitergeben. Eine Whitelabel-Lizenz ist nicht übertragbar, außer zusammen mit dem Projekt, für das sie erworben wurde.
+Wer die lizenzierte Software oder ein daraus erstelltes Projekt weitergibt, muss diese Lizenz beifügen und die Pflichten aus Abschnitt 3 an den Empfänger weitergeben.
 
 ## 7. Marken
 
@@ -75,9 +69,9 @@ Es gilt das Recht der Bundesrepublik Deutschland. Ist der Lizenznehmer Kaufmann,
 1. **Scope.** Applies to all files marked `LicenseRef-MGD` or located in directories assigned to the MGD License in `LICENSING.md` – in particular starter templates, reference platforms, the "powered by" label, its logos and every project derived from them. MIT-licensed parts stay MIT; versions previously released under MIT remain MIT.
 2. **Rights.** Non-exclusive, worldwide, free, perpetual right to use (including commercially), copy, modify, use for your own or third-party projects and redistribute – subject to this license.
 3. **Mandatory label and license page.** Every installation must visibly show **"powered by: Michael Gahn DESIGN"** with the supplied logo, linking to https://michael-gahn.de in a new tab, at least in public page footers, on public and private landing pages, on all login pages, in the backoffice footer and in the settings. A page **Settings › License** must show the label and this license text unchanged. Label, logo, link, license page and this file must not be removed, altered, hidden, shrunk or suppressed by technical means. Only the provided alignment (left, center, right) and the automatic light/dark adaptation are allowed.
-4. **White-label license.** Removal or replacement is only allowed with a white-label license from the licensor: one project and its listed domains, one-time payment (price: EUR 500; conditions stated at purchase), proven by a digitally signed license key.
+4. **No white-label license.** There is none. Label, license page and notices referring to Michael Gahn DESIGN, michael-gahn.de and theme.michael-gahn.de must not be removed, replaced or altered.
 5. **Paid modules and templates** are not covered by this license; their own terms apply. They may only be activated with a valid license key and must not be redistributed.
-6. **Redistribution** requires including this license and passing on the obligations of section 3. A white-label license is only transferable together with its project.
+6. **Redistribution** requires including this license and passing on the obligations of section 3.
 7. **Trademarks.** Name and logo may only be used in the mandatory label.
 8. **Termination.** Rights end automatically on breach; they are reinstated if a first breach is cured within 30 days.
 9. **Warranty and liability.** Provided free of charge without warranty; liability limited to intent, gross negligence, product liability law and injury to life, body or health. Legal templates are not legal advice.

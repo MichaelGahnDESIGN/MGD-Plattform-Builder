@@ -11,8 +11,8 @@ namespace MGD\Starter\Core\License;
 final class LicenseIntegrity
 {
     public const FILES = [
-        'MGD-Lizenz.md' => 'fe8adc858e1387434d0da6885a0ecfef892b2690e1c94b39753dcc1d00042cb7',
-        'src/Core/License/PoweredBy.php' => '9b578a7640e93690b6bd7bd341d5f3f3190b207e1a190dba96d24e8c17ca96f2',
+        'MGD-Lizenz.md' => '83064d9a0fbca7ca7e8c661d6d6f46d8ca91d9f48fd03d654ae1c5b9e7b3bb86',
+        'src/Core/License/PoweredBy.php' => '684b844c6919642233ad97a4a54560a3028841cba03c8e66c59886bf97167609',
         'public/assets/css/powered-by.css' => 'b0735b5d9778909cd65d941a2a6d46164bef27afdcd13b0dd0cc7ec7ee9f8615',
         'public/assets/brand/mgd-logo-light.svg' => '44f68864d9fbf98bd15d23a82067f17d91fa9361c00c647e4067364f760f48a6',
         'public/assets/brand/mgd-logo-dark.svg' => '63fa802f9b545beec74097148117a113daa11e8ded1ae208483fca651583c12e',

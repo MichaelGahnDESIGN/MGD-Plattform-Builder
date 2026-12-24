@@ -7,11 +7,10 @@ namespace MGD\Starter\Core\License;
 use PDO;
 
 /**
- * Speichert geprüfte Lizenzschlüssel (Whitelabel pro Projekt, Module pro Modul-ID).
+ * Speichert geprüfte Lizenzschlüssel (Module pro Modul-ID).
  */
 final class LicenseRepository
 {
-    public const WHITELABEL_SUBJECT = 'project';
 
     public function __construct(private readonly PDO $database)
     {
