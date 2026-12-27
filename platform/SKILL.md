@@ -224,3 +224,6 @@ When the user requests Michael's German comment style, use `/code-kommentare`
 `platform/skills/code-kommentare/` in the foundation; installation and examples
 are documented in `WIKI/Code-Kommentare.md`. Keep safety explanations and valid
 syntax. The style does not change runtime behavior or authorize live changes.
+
+## Risikobasierte Prüfungen
+Bei risikoreichen Features den bestehenden [Feature-Governance-Vertrag](../WIKI/09-GOVERNANCE/FEATURE-GOVERNANCE.md) einschließlich risikobasierter Nachweise beachten. Keine verpflichtende Prüfung durch optionale Studio-/KI-Workflows ersetzen; kein Release ohne Freigabe. Fehlende Tests transparent als nicht geprüft ausweisen.
