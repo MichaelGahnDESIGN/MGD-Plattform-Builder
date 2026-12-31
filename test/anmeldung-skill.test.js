@@ -44,3 +44,11 @@ test('Skill-Dateien enthalten keine echten Adressen und keine http://-URLs', () 
     }
   }
 });
+
+test('Registrierung und Methodenwahl bewahren Identität und Zugriff', () => {
+  for (const term of ['Registrierung ohne Passwort', 'Anmeldemethoden', 'letzte nutzbare Methode', 'Konto-ID', 'beide Wechselrichtungen', 'falschen Zweck']) {
+    assert.ok(skill.includes(term), term);
+  }
+  assert.match(read('platform/SKILL.md'), /passwordless registration/);
+  assert.match(read('wiki/32-Anmeldung-Einmalcode-und-Passkeys.md'), /Anmeldemethoden ändern/);
+});

@@ -20,10 +20,12 @@ tokens. Never ask whether to build them – only how to configure them.
 ## Login building block (every project with accounts)
 
 Every project with accounts gets the standard login from [anmeldung](skills/anmeldung/SKILL.md):
-optional login by e-mail one-time code (6 digits, 15 minutes, single use, max. 5 attempts, stored only as
-HMAC, never reveals whether an account exists), the password login as fallback, and a second factor by
-TOTP or passkey (WebAuthn, e.g. Apple Passwords). Without working mail delivery the code option is hidden.
-Inventory existing sessions, 2FA and mail first and extend them. Never ask whether to build it – only how.
+passwordless registration and sign-in by email one-time code (6 digits, 15 minutes, single use,
+max. 5 attempts, HMAC only, neutral request responses). In account settings let people enable
+or disable password and email code separately. Require fresh proof and keep at least one usable
+method. Preserve the same account ID across web, games and apps. Existing users retain their
+methods until they opt in. Keep TOTP or passkeys as independent second factors. Hide code setup
+without working delivery. Inventory existing sessions, 2FA and mail first and extend them. Never ask whether to build it – only how.
 
 ## Stripe settings when Stripe is selected
 
